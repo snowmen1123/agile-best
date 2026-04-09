@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>聯絡我們｜AgileBest — 免費雲端諮詢</title>
+  <meta name="description" content="聯絡 AgileBest 專業顧問，取得 Cloudflare、多雲架構、AI 解決方案與 MSP 維運的免費諮詢服務。" />
+  <meta name="keywords" content="AgileBest聯絡,雲端諮詢,Cloudflare諮詢,免費評估,MSP服務" />
+  <link rel="canonical" href="https://www.agile-best.com/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="聯絡 AgileBest｜免費雲端架構諮詢" />
+  <meta property="og:description" content="填寫表單，AgileBest 顧問將於一個工作日內回覆，提供免費的雲端架構與資安評估。" />
+  <meta property="og:url" content="https://www.agile-best.com/contact.html" />
+  <link rel="stylesheet" href="./assets/shared.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://www.agile-best.com/contact.html",
+    "name": "聯絡 AgileBest",
+    "url": "https://www.agile-best.com/contact.html",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"首頁","item":"https://www.agile-best.com/"},
+        {"@type":"ListItem","position":2,"name":"聯絡我們","item":"https://www.agile-best.com/contact.html"}
+      ]
+    },
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "AgileBest",
+      "email": "jackie@agile-best.com",
+      "url": "https://www.agile-best.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "jackie@agile-best.com",
+        "availableLanguage": ["zh-TW","en"]
+      }
+    }
+  }
+  </script>
+  <style>
+  /* ── CONTACT PAGE ── */
+  .contact-layout { padding: 5rem 0; }
+  .contact-layout .container { display: grid; grid-template-columns: 1fr 420px; gap: 4rem; align-items: start; }
+  /* Form */
+  .contact-form-wrap { background: white; border: 1px solid var(--border); border-radius: 16px; padding: 2.5rem; }
+  .contact-form-wrap h2 { font-family: var(--font-h); font-size: 1.35rem; font-weight: 800; color: var(--text-dark); margin-bottom: 1.75rem; }
+  .form-row { margin-bottom: 1.25rem; }
+  .form-row label { display: block; font-size: .84rem; font-weight: 600; color: var(--text-dark); margin-bottom: .4rem; }
+  .form-row label .req { color: var(--purple); margin-left: 2px; }
+  .form-row input, .form-row select, .form-row textarea {
+    width: 100%; padding: .7rem 1rem;
+    border: 1.5px solid var(--border); border-radius: 8px;
+    font-size: .9rem; font-family: inherit; color: var(--text-dark);
+    background: #fafafa; transition: border-color .2s, box-shadow .2s;
+    box-sizing: border-box;
+  }
+  .form-row input:focus, .form-row select:focus, .form-row textarea:focus {
+    outline: none; border-color: var(--purple); box-shadow: 0 0 0 3px rgba(131,103,171,.12); background: white;
+  }
+  .form-row textarea { resize: vertical; min-height: 130px; }
+  .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-check { display: flex; gap: .75rem; align-items: flex-start; margin-bottom: 1.5rem; }
+  .form-check input[type="checkbox"] { margin-top: .2rem; flex-shrink: 0; accent-color: var(--purple); }
+  .form-check label { font-size: .83rem; color: var(--text); line-height: 1.6; }
+  .form-submit .btn-primary { width: 100%; text-align: center; justify-content: center; padding: .9rem; font-size: 1rem; }
+  .form-note { text-align: center; font-size: .78rem; color: var(--text-light); margin-top: .75rem; }
+  /* Info sidebar */
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .info-card { background: white; border: 1px solid var(--border); border-radius: 14px; padding: 1.75rem; }
+  .info-card h3 { font-family: var(--font-h); font-size: .95rem; font-weight: 800; color: var(--text-dark); margin-bottom: 1.25rem; display: flex; align-items: center; gap: .5rem; }
+  .info-card h3 span { font-size: 1.1rem; }
+  .info-row { display: flex; gap: .75rem; align-items: flex-start; margin-bottom: 1rem; }
+  .info-row:last-child { margin-bottom: 0; }
+  .info-icon { width: 36px; height: 36px; border-radius: 8px; background: var(--purple-bg); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .info-icon svg { width: 16px; height: 16px; stroke: var(--purple); }
+  .info-text { font-size: .88rem; color: var(--text); line-height: 1.6; }
+  .info-text a { color: var(--purple); font-weight: 600; text-decoration: none; }
+  .info-text a:hover { text-decoration: underline; }
+  /* Response time badge */
+  .response-badge { background: var(--purple-bg); border: 1px solid rgba(131,103,171,.2); border-radius: 10px; padding: 1.25rem; text-align: center; }
+  .response-badge .rb-num { font-family: var(--font-h); font-size: 2rem; font-weight: 900; color: var(--purple); }
+  .response-badge .rb-label { font-size: .82rem; color: var(--text-light); }
+  /* Service checkboxes */
+  .service-check-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .svc-checkbox { display: flex; align-items: center; gap: .5rem; font-size: .84rem; color: var(--text); }
+  .svc-checkbox input { accent-color: var(--purple); }
+  /* FAQ teaser */
+  .faq-teaser { background: var(--bg-alt); padding: 4rem 0; }
+  .faq-teaser .container { max-width: 720px; }
+  .faq-teaser h2 { font-family: var(--font-h); font-size: 1.5rem; font-weight: 800; text-align: center; color: var(--text-dark); margin-bottom: 2rem; }
+  .faq-list { display: flex; flex-direction: column; gap: 1rem; }
+  .faq-q { background: white; border: 1px solid var(--border); border-radius: 10px; }
+  .faq-btn { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 1.1rem 1.25rem; background: none; border: none; cursor: pointer; text-align: left; font-size: .93rem; font-weight: 600; color: var(--text-dark); font-family: inherit; }
+  .faq-btn .faq-arrow { transition: transform .25s; font-size: 1.2rem; color: var(--purple); }
+  .faq-q.open .faq-arrow { transform: rotate(180deg); }
+  .faq-ans { display: none; padding: 0 1.25rem 1.25rem; font-size: .88rem; color: var(--text); line-height: 1.75; }
+  .faq-q.open .faq-ans { display: block; }
+  /* Responsive */
+  @media (max-width: 960px) {
+    .contact-layout .container { grid-template-columns: 1fr; gap: 2.5rem; }
+    .contact-info { order: -1; }
+  }
+  @media (max-width: 600px) {
+    .form-2col { grid-template-columns: 1fr; }
+    .service-check-grid { grid-template-columns: 1fr; }
+  }
+  </style>
+</head>
+<body data-page="contact">
+
+<div id="nav-placeholder"></div>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb-bar">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="./index.html">首頁</a>
+      <span>聯絡我們</span>
+    </nav>
+  </div>
+</div>
+
+<!-- Page Banner -->
+<div class="page-banner-wrap">
+  <div class="container">
+    <h1 class="page-banner-title">聯絡我們</h1>
+    <p class="page-banner-sub">填寫表單，我們的顧問將於一個工作日內與您聯繫，提供免費評估</p>
+  </div>
+</div>
+
+<!-- Main Contact Layout -->
+<section class="contact-layout" id="form">
+  <div class="container">
+    <!-- Form -->
+    <div class="contact-form-wrap">
+      <h2>填寫免費諮詢表單</h2>
+      <form action="#" method="post" novalidate>
+        <div class="form-2col">
+          <div class="form-row">
+            <label for="name">姓名 <span class="req">*</span></label>
+            <input type="text" id="name" name="name" placeholder="王小明" required />
+          </div>
+          <div class="form-row">
+            <label for="company">公司名稱 <span class="req">*</span></label>
+            <input type="text" id="company" name="company" placeholder="ABC 科技股份有限公司" required />
+          </div>
+        </div>
+        <div class="form-2col">
+          <div class="form-row">
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="name@company.com" required />
+          </div>
+          <div class="form-row">
+            <label for="phone">電話</label>
+            <input type="tel" id="phone" name="phone" placeholder="+886 2 1234 5678" />
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="service">感興趣的服務 <span class="req">*</span></label>
+          <select id="service" name="service" required>
+            <option value="">請選擇…</option>
+            <option value="cloudflare">Cloudflare 資安防護</option>
+            <option value="cloud">多雲架構整合</option>
+            <option value="ai">AI 解決方案</option>
+            <option value="msp">24×7 MSP 維運</option>
+            <option value="other">其他</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>需求服務（可複選）</label>
+          <div class="service-check-grid" style="margin-top:.5rem;">
+            <label class="svc-checkbox"><input type="checkbox" name="needs" value="ddos"> DDoS 防護</label>
+            <label class="svc-checkbox"><input type="checkbox" name="needs" value="waf"> WAF 部署</label>
+            <label class="svc-checkbox"><input type="checkbox" name="needs" value="cdn"> CDN 加速</label>
+            <label class="svc-checkbox"><input type="checkbox" name="needs" value="zerotrust"> Zero Trust</label>
+            <label class="svc-checkbox"><input type="checkbox" name="needs" value="migration"> 雲端遷移</label>
+            <label class="svc-checkbox"><input type="checkbox" name="needs" value="ai_app"> AI 應用開發</label>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="message">需求說明</label>
+          <textarea id="message" name="message" placeholder="請描述您目前面臨的挑戰或需求，我們將為您量身規劃解決方案…"></textarea>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="privacy" name="privacy" required />
+          <label for="privacy">我同意 AgileBest 依隱私權政策處理我的個人資料，用於聯繫與服務諮詢目的。</label>
+        </div>
+        <div class="form-submit">
+          <button type="submit" class="btn-primary">送出諮詢申請 →</button>
+        </div>
+        <p class="form-note">填寫後通常於 1 個工作日內回覆 · 所有資料嚴格保密</p>
+      </form>
+    </div>
+
+    <!-- Info Sidebar -->
+    <div class="contact-info">
+      <div class="response-badge">
+        <div class="rb-num">&lt; 1 工作日</div>
+        <div class="rb-label">平均首次回覆時間</div>
+      </div>
+
+      <div class="info-card">
+        <h3><span>📧</span> 聯絡資訊</h3>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="info-text">
+            <div style="font-weight:600;margin-bottom:.1rem;">電子郵件</div>
+            <a href="mailto:jackie@agile-best.com">jackie@agile-best.com</a>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div class="info-text">
+            <div style="font-weight:600;margin-bottom:.1rem;">官方網站</div>
+            <a href="https://www.agile-best.com/" target="_blank" rel="noopener">www.agile-best.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3><span>⏰</span> 服務時間</h3>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div class="info-text">
+            <div style="font-weight:600;">業務諮詢</div>
+            <div>週一至週五 09:00 – 18:00 (GMT+8)</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div class="info-text">
+            <div style="font-weight:600;">MSP 維運支援</div>
+            <div>24×7 全年無休緊急事件響應</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3><span>🌏</span> 服務地區</h3>
+        <div class="info-text" style="line-height:1.9;">
+          🇹🇼 台灣　🇭🇰 香港　🇸🇬 新加坡<br>
+          🇲🇾 馬來西亞　🇯🇵 日本<br>
+          <span style="font-size:.8rem;color:var(--text-light);margin-top:.5rem;display:block;">APJC 亞太地區全面覆蓋</span>
+        </div>
+      </div>
+
+      <div class="info-card" style="background:var(--purple-bg); border-color:rgba(131,103,171,.2);">
+        <h3 style="color:var(--purple);"><span>☁️</span> 免費評估內容</h3>
+        <ul style="font-size:.85rem;color:var(--text);line-height:2;padding-left:1.25rem;margin:0;">
+          <li>現有架構資安評估</li>
+          <li>Cloudflare 導入方案建議</li>
+          <li>多雲成本優化試算</li>
+          <li>AI 應用可行性分析</li>
+          <li>MSP 維運範圍規劃</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-teaser">
+  <div class="container">
+    <h2>常見問題</h2>
+    <div class="faq-list" role="list">
+      <div class="faq-q" role="listitem">
+        <button class="faq-btn" aria-expanded="false">
+          諮詢後多久會收到回覆？
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-ans">一般情況下，我們的顧問會在 1 個工作日內以 Email 或電話與您聯繫。緊急需求可直接寄信至 jackie@agile-best.com 並說明急迫性。</div>
+      </div>
+      <div class="faq-q" role="listitem">
+        <button class="faq-btn" aria-expanded="false">
+          初次諮詢是否需要費用？
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-ans">完全免費。AgileBest 提供無附帶條件的免費架構評估與服務建議，我們相信唯有真正了解客戶需求，才能提供最合適的解決方案。</div>
+      </div>
+      <div class="faq-q" role="listitem">
+        <button class="faq-btn" aria-expanded="false">
+          AgileBest 服務哪些地區的客戶？
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-ans">我們主要服務台灣、香港、新加坡、馬來西亞及日本的企業客戶，並透過 Cloudflare APJC 授權代理資格，提供完整的亞太地區本地化技術支援。</div>
+      </div>
+      <div class="faq-q" role="listitem">
+        <button class="faq-btn" aria-expanded="false">
+          可以只採購單一服務嗎？
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-ans">當然可以。您可以只採購 Cloudflare 防護、只委託 MSP 維運，或只購置特定雲端服務。我們提供模組化服務，依您的預算與需求彈性搭配。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="./components/nav.js"></script>
+<script src="./components/footer.js"></script>
+<script src="./components/loader.js"></script>
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const q = btn.closest('.faq-q');
+      const open = q.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  });
+</script>
+</body>
+</html>

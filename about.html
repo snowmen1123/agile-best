@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>關於我們｜AgileBest Technology Co. — 亞洲 AI 雲端服務先驅</title>
+  <meta name="description" content="AgileBest 自 2016 年深耕亞洲雲端市場，擁有 30+ 認證工程師、10+ 年實戰經驗，為 Cloudflare APJC 亞太授權代理商，提供 AI、多雲、資安及 24×7 MSP 維運服務。" />
+  <meta name="keywords" content="AgileBest,關於我們,Cloudflare代理商,APJC,AI雲端,MSP維運,雲端整合" />
+  <link rel="canonical" href="https://www.agile-best.com/about.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="關於 AgileBest｜亞洲 AI 雲端服務先驅" />
+  <meta property="og:description" content="2016 年創立，30+ 認證工程師，Cloudflare APJC 亞太授權代理商，專注 AI 智慧服務、多雲整合與資安防護。" />
+  <meta property="og:url" content="https://www.agile-best.com/about.html" />
+  <link rel="stylesheet" href="./assets/shared.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": "https://www.agile-best.com/about.html",
+    "name": "關於 AgileBest",
+    "url": "https://www.agile-best.com/about.html",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"首頁","item":"https://www.agile-best.com/"},
+        {"@type":"ListItem","position":2,"name":"關於我們","item":"https://www.agile-best.com/about.html"}
+      ]
+    },
+    "about": {
+      "@type": "Organization",
+      "name": "AgileBest",
+      "foundingDate": "2016",
+      "numberOfEmployees": {"@type":"QuantitativeValue","minValue":30},
+      "areaServed": ["TW","HK","SG","MY","JP"],
+      "knowsAbout": ["Cloudflare","AWS","Google Cloud","Tencent Cloud","Huawei Cloud","AI Solutions","MSP","Cybersecurity"]
+    }
+  }
+  </script>
+  <style>
+  /* ── ABOUT PAGE ── */
+  .about-intro { padding: 5rem 0; }
+  .about-intro .container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .about-text h2 { font-family: var(--font-h); font-size: clamp(1.6rem,3vw,2.2rem); font-weight: 800; color: var(--text-dark); margin-bottom: 1.25rem; line-height: 1.35; }
+  .about-text h2 em { color: var(--purple); font-style: normal; }
+  .about-text p { font-size: .97rem; line-height: 1.9; color: var(--text); margin-bottom: 1rem; }
+  .about-visual { position: relative; }
+  .about-visual-box {
+    background: linear-gradient(135deg, var(--purple-bg) 0%, #ede9f7 100%);
+    border-radius: 16px; padding: 2.5rem; text-align: center;
+    border: 1px solid rgba(131,103,171,.15);
+  }
+  .av-year { font-family: var(--font-h); font-size: 5rem; font-weight: 900; color: var(--purple); line-height: 1; }
+  .av-since { font-size: .85rem; color: var(--text-light); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 2rem; }
+  .av-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
+  .av-fact { background: white; border-radius: 10px; padding: 1rem; }
+  .av-fact .num { font-family: var(--font-h); font-size: 1.8rem; font-weight: 800; color: var(--purple); }
+  .av-fact .lbl { font-size: .78rem; color: var(--text-light); }
+  /* Timeline */
+  .timeline-section { background: var(--bg-alt); padding: 5rem 0; }
+  .timeline-section h2 { font-family: var(--font-h); font-size: 1.75rem; font-weight: 800; text-align: center; color: var(--text-dark); margin-bottom: 3rem; }
+  .timeline { position: relative; max-width: 700px; margin: 0 auto; }
+  .timeline::before { content: ''; position: absolute; left: 120px; top: 0; bottom: 0; width: 2px; background: rgba(131,103,171,.2); }
+  .tl-item { display: flex; gap: 2.5rem; margin-bottom: 2.5rem; position: relative; }
+  .tl-year { width: 100px; flex-shrink: 0; text-align: right; font-family: var(--font-h); font-size: 1rem; font-weight: 800; color: var(--purple); padding-top: .15rem; }
+  .tl-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--purple); flex-shrink: 0; margin-top: .3rem; position: relative; z-index: 1; }
+  .tl-body h4 { font-family: var(--font-h); font-size: 1rem; font-weight: 700; color: var(--text-dark); margin-bottom: .3rem; }
+  .tl-body p { font-size: .88rem; color: var(--text); line-height: 1.7; }
+  /* Team */
+  .team-section { padding: 5rem 0; }
+  .team-section h2 { font-family: var(--font-h); font-size: 1.75rem; font-weight: 800; text-align: center; color: var(--text-dark); margin-bottom: .75rem; }
+  .section-lead { text-align: center; color: var(--text-light); font-size: .95rem; margin-bottom: 3rem; }
+  .cert-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; max-width: 900px; margin: 0 auto; }
+  .cert-card { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem 1.5rem; text-align: center; transition: box-shadow .25s, transform .25s; }
+  .cert-card:hover { box-shadow: 0 8px 24px rgba(131,103,171,.12); transform: translateY(-4px); }
+  .cert-icon { width: 52px; height: 52px; border-radius: 12px; background: var(--purple-bg); margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; }
+  .cert-icon svg { width: 26px; height: 26px; stroke: var(--purple); }
+  .cert-card h4 { font-family: var(--font-h); font-size: .95rem; font-weight: 700; color: var(--text-dark); margin-bottom: .4rem; }
+  .cert-card p { font-size: .82rem; color: var(--text-light); line-height: 1.6; }
+  /* Values */
+  .values-section { background: var(--purple); padding: 5rem 0; }
+  .values-section h2 { font-family: var(--font-h); font-size: 1.75rem; font-weight: 800; text-align: center; color: white; margin-bottom: 3rem; }
+  .values-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+  .val-card { background: rgba(255,255,255,.1); border-radius: 12px; padding: 2rem 1.5rem; text-align: center; border: 1px solid rgba(255,255,255,.15); }
+  .val-num { font-family: var(--font-h); font-size: 2.5rem; font-weight: 900; color: var(--lime); line-height: 1; margin-bottom: .5rem; }
+  .val-label { font-size: .9rem; color: rgba(255,255,255,.85); }
+  /* Verticals */
+  .verticals-section { padding: 5rem 0; }
+  .verticals-section h2 { font-family: var(--font-h); font-size: 1.75rem; font-weight: 800; text-align: center; color: var(--text-dark); margin-bottom: .75rem; }
+  .vert-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-top: 2.5rem; }
+  .vert-card { border-radius: 12px; padding: 2rem; background: white; border: 1px solid var(--border); transition: box-shadow .25s; }
+  .vert-card:hover { box-shadow: 0 6px 20px rgba(131,103,171,.1); }
+  .vert-card h4 { font-family: var(--font-h); font-size: 1rem; font-weight: 700; color: var(--purple); margin-bottom: .5rem; }
+  .vert-card p { font-size: .85rem; color: var(--text); line-height: 1.7; }
+  /* Responsive */
+  @media (max-width: 960px) {
+    .about-intro .container { grid-template-columns: 1fr; gap: 2.5rem; }
+    .values-grid { grid-template-columns: repeat(2,1fr); }
+    .vert-grid { grid-template-columns: repeat(2,1fr); }
+    .cert-grid { grid-template-columns: repeat(2,1fr); }
+  }
+  @media (max-width: 600px) {
+    .values-grid, .vert-grid, .cert-grid { grid-template-columns: 1fr; }
+    .timeline::before { left: 80px; }
+    .tl-year { width: 60px; font-size: .85rem; }
+    .av-facts { grid-template-columns: 1fr 1fr; }
+  }
+  </style>
+</head>
+<body data-page="about">
+
+<div id="nav-placeholder"></div>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb-bar">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="./index.html">首頁</a>
+      <span>關於我們</span>
+    </nav>
+  </div>
+</div>
+
+<!-- Page Banner -->
+<div class="page-banner-wrap">
+  <div class="container">
+    <h1 class="page-banner-title">關於 AgileBest</h1>
+    <p class="page-banner-sub">深耕亞洲雲端市場十年，以 AI 驅動下一代智慧基礎設施</p>
+  </div>
+</div>
+
+<!-- Company Intro -->
+<section class="about-intro">
+  <div class="container">
+    <div class="about-text">
+      <h2>亞洲領先的 <em>AI 智慧服務</em><br>與雲端供應商</h2>
+      <p>因應巨量資料時代的來臨，IT 技術持續更新與商業市場的快速變化，AgileBest 提供相關產品與資料管理解決方案，以規劃和安裝服務及專案管理為中心，成為客戶最佳合作夥伴。</p>
+      <p>AgileBest 自 2016 年開始進入雲端市場服務，為亞洲領先 AI 人工智慧服務與雲端供應商，致力於實踐 AI 成為企業成長動能。我們結合雲端、機器學習與大數據分析技術，協助企業透過 IT 現代化、商業模式數據化與 AI 科技導入，實現企業未來的可能性。</p>
+      <p>身為 <strong>Cloudflare APJC 亞太地區授權代理商</strong>，同時代理 AWS、Google Cloud、Tencent Cloud、Huawei Cloud，提供 Machine Learning（機器學習）、Infrastructure（基礎架構）、Data Analytics（資料分析）、Cloud Migration（雲端搬遷）、Security（雲端資安）、Infrastructure Training（基礎架構訓練）及 Generative AI（生成式 AI）等服務，並提供 MSP 雲端全託管運維服務。</p>
+      <a href="./contact.html" class="btn-primary" style="margin-top:.5rem;">免費諮詢 →</a>
+    </div>
+    <div class="about-visual">
+      <div class="about-visual-box">
+        <div class="av-year">2016</div>
+        <div class="av-since">SINCE FOUNDING</div>
+        <div class="av-facts">
+          <div class="av-fact">
+            <div class="num">30<span style="font-size:1.2rem">+</span></div>
+            <div class="lbl">認證工程師</div>
+          </div>
+          <div class="av-fact">
+            <div class="num">10<span style="font-size:1.2rem">+</span></div>
+            <div class="lbl">年雲端經驗</div>
+          </div>
+          <div class="av-fact">
+            <div class="num">500<span style="font-size:1.2rem">+</span></div>
+            <div class="lbl">企業客戶</div>
+          </div>
+          <div class="av-fact">
+            <div class="num">24×7</div>
+            <div class="lbl">MSP 維運</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Bar -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-bar-inner">
+      <div class="stat-item">
+        <span class="stat-num">2016</span>
+        <span class="stat-label">年創立</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">30+</span>
+        <span class="stat-label">認證工程師</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">企業服務案例</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">24×7</span>
+        <span class="stat-label">全天候 MSP 維運</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">APJC</span>
+        <span class="stat-label">Cloudflare 授權代理</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Timeline -->
+<section class="timeline-section" id="history">
+  <div class="container">
+    <h2>發展歷程</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-year">2016</div>
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <h4>AgileBest 成立</h4>
+          <p>在台灣正式成立，以雲端整合與資訊安全為核心業務，服務首批企業客戶。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2018</div>
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <h4>取得 AWS Advanced Partner 資質</h4>
+          <p>獲得 AWS 進階合作夥伴認證，正式進入多雲代理市場，服務規模快速擴展。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2020</div>
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <h4>拓展 MSP 維運服務</h4>
+          <p>推出 24×7 MSP 監控維運體系，建立 SLA 保障機制，大幅降低客戶雲端運維成本。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2022</div>
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <h4>成為 Cloudflare APJC 亞太授權代理商</h4>
+          <p>取得 Cloudflare 亞太地區授權代理商資格，正式提供 Cloudflare 全產品線本地化服務支援。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2024</div>
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <h4>AI 智慧服務全面落地</h4>
+          <p>推出企業級 AI 應用解決方案，整合 LLM、RAG 與雲端 GPU 資源，協助客戶實現 AI 轉型。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications / Team -->
+<section class="team-section" id="cert">
+  <div class="container">
+    <h2>認證資質</h2>
+    <p class="section-lead">30+ 位工程師持有業界頂尖認證，為客戶提供有憑有據的技術服務</p>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <h4>Cloudflare Certified</h4>
+        <p>APJC 亞太授權代理商，全產品線技術認證工程師</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+        </div>
+        <h4>AWS Certified</h4>
+        <p>Solutions Architect、DevOps Engineer、Security Specialty 等多項 AWS 認證</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h4>Google Cloud Partner</h4>
+        <p>GCP Professional Architect 及 Data Engineer 認證團隊</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h4>資安認證</h4>
+        <p>CISSP、CEH、ISO 27001 Lead Implementer，資安團隊全方位防護能力</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        </div>
+        <h4>Huawei Cloud Partner</h4>
+        <p>Huawei Cloud 授權服務商，提供企業私有雲與混合雲解決方案</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h4>Tencent Cloud Partner</h4>
+        <p>騰訊雲授權代理商，協助台港澳企業進入大中華市場雲端服務</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Core Values / Numbers -->
+<section class="values-section">
+  <div class="container">
+    <h2>AgileBest 核心數字</h2>
+    <div class="values-grid">
+      <div class="val-card">
+        <div class="val-num">99.9%</div>
+        <div class="val-label">SLA 服務可用率承諾</div>
+      </div>
+      <div class="val-card">
+        <div class="val-num">&lt;15min</div>
+        <div class="val-label">P1 事件首次回應時間</div>
+      </div>
+      <div class="val-card">
+        <div class="val-num">5+</div>
+        <div class="val-label">代理雲端平台</div>
+      </div>
+      <div class="val-card">
+        <div class="val-num">APJC</div>
+        <div class="val-label">Cloudflare 亞太授權代理</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Industry Verticals -->
+<section class="verticals-section" id="team">
+  <div class="container">
+    <h2>深耕行業 垂直解決方案</h2>
+    <p class="section-lead">AgileBest 針對各產業特性，提供量身打造的雲端與 AI 解決方案</p>
+    <div class="vert-grid">
+      <div class="vert-card" id="igaming">
+        <h4>🎮 娛樂產業 / iGaming</h4>
+        <p>專為娛樂產業客群提供雲端與地端應用技術整合和網路優化，協助跨國集團遊戲服務事業體打造<strong>一站式遊戲整合服務平台</strong>，實現線上遊戲供應鏈的各樣服務串接與資訊安全無縫整合，簡化應用管理流程，大幅提升終端客戶體驗與安全性。</p>
+        <ul style="margin:.75rem 0 0 1rem;font-size:.83rem;color:var(--text);line-height:1.9;">
+          <li>多雲整合管理平台</li>
+          <li>影音媒體交付與 SDK 整合服務</li>
+          <li>APP 開發設計</li>
+          <li>大數據分析系統整合服務</li>
+          <li>多元線上金流閘道接取與安全</li>
+          <li>多媒體行銷管理平台</li>
+          <li>客服系統建置與串接服務</li>
+          <li>中國地區網路加速方案</li>
+          <li>DDoS 防護 / CDN 低延遲加速（sub-100ms）</li>
+          <li>KYC / AML 合規整合、多司法管轄區合規架構</li>
+        </ul>
+      </div>
+      <div class="vert-card">
+        <h4>🏦 金融科技</h4>
+        <p>符合金管會法規要求的金融雲架構，WAF 防護、DDoS 緩解、數據加密與稽核日誌，保障金融交易安全。</p>
+      </div>
+      <div class="vert-card">
+        <h4>🛒 電子商務</h4>
+        <p>彈性擴縮容架構、全球 CDN 加速、Bot 防護與購物季流量峰值管理，電商高可用性最佳實踐。</p>
+      </div>
+      <div class="vert-card">
+        <h4>🏭 製造業</h4>
+        <p>工廠 OT/IT 融合、邊緣運算部署、IoT 數據上雲及 AI 預測性維護，推動智慧製造轉型。</p>
+      </div>
+      <div class="vert-card">
+        <h4>🏛️ 政府機關</h4>
+        <p>符合政府資安規範的雲端遷移方案，資安健診、滲透測試及合規報告，支援政府數位轉型計畫。</p>
+      </div>
+      <div class="vert-card">
+        <h4>🎓 教育科技</h4>
+        <p>線上教育平台高併發架構、學習系統 AI 個人化推薦、教育數據分析與全球學員 CDN 加速部署。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" aria-label="聯絡我們">
+  <div class="container">
+    <h2>了解 AgileBest 如何協助<span>您的業務成長</span></h2>
+    <p>無論是多雲整合、Cloudflare 部署還是 AI 解決方案，我們的專業顧問團隊隨時準備為您服務。</p>
+    <div class="cta-actions">
+      <a href="./contact.html" class="btn-primary" style="font-size:.95rem;padding:.85rem 2rem;">立即免費諮詢 →</a>
+      <a href="./services.html" class="btn-outline" style="font-size:.95rem;padding:.83rem 2rem;">查看產品服務</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="./components/nav.js"></script>
+<script src="./components/footer.js"></script>
+<script src="./components/loader.js"></script>
+</body>
+</html>

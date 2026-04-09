@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>產品服務｜AgileBest — Cloudflare、AWS、AI 雲端整合服務</title>
+  <meta name="description" content="AgileBest 提供 Cloudflare 資安防護、AWS/GCP 多雲架構、AI 解決方案、24×7 MSP 維運服務，為亞洲企業量身打造雲端策略。" />
+  <meta name="keywords" content="Cloudflare代理,AWS,Google Cloud,AI雲端,MSP維運,多雲整合,資安防護,DDoS防護,WAF" />
+  <link rel="canonical" href="https://www.agile-best.com/services.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AgileBest 產品服務｜Cloudflare · 多雲 · AI · MSP" />
+  <meta property="og:description" content="Cloudflare APJC 授權代理、多雲整合、AI 落地、24×7 MSP 維運，AgileBest 一站式雲端服務。" />
+  <meta property="og:url" content="https://www.agile-best.com/services.html" />
+  <link rel="stylesheet" href="./assets/shared.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://www.agile-best.com/services.html",
+    "name": "AgileBest 產品服務",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"首頁","item":"https://www.agile-best.com/"},
+        {"@type":"ListItem","position":2,"name":"產品服務","item":"https://www.agile-best.com/services.html"}
+      ]
+    },
+    "mainEntity": {
+      "@type": "OfferCatalog",
+      "name": "AgileBest 服務目錄",
+      "itemListElement": [
+        {"@type":"Offer","name":"Cloudflare 資安防護","description":"DDoS緩解、WAF、CDN加速、Zero Trust SASE"},
+        {"@type":"Offer","name":"多雲架構整合","description":"AWS、Google Cloud、Tencent Cloud、Huawei Cloud 多雲策略"},
+        {"@type":"Offer","name":"AI 解決方案","description":"LLM 部署、RAG 知識庫、AI 應用開發、GPU 雲端資源"},
+        {"@type":"Offer","name":"24×7 MSP 維運","description":"全年無休監控、事件響應、成本優化、SLA 保障"}
+      ]
+    }
+  }
+  </script>
+  <style>
+  /* ── SERVICES PAGE ── */
+  .svc-category { padding: 4.5rem 0; }
+  .svc-category + .svc-category { border-top: 1px solid var(--border); }
+  .svc-category.alt { background: var(--bg-alt); }
+  .svc-cat-header { display: flex; align-items: flex-start; gap: 2rem; margin-bottom: 2.5rem; }
+  .svc-cat-icon {
+    width: 64px; height: 64px; border-radius: 14px; flex-shrink: 0;
+    background: var(--purple-bg); display: flex; align-items: center; justify-content: center;
+  }
+  .svc-cat-icon svg { width: 30px; height: 30px; stroke: var(--purple); }
+  .svc-cat-title h2 { font-family: var(--font-h); font-size: clamp(1.35rem,2.5vw,1.75rem); font-weight: 800; color: var(--text-dark); margin-bottom: .4rem; }
+  .svc-cat-title p { font-size: .95rem; color: var(--text); line-height: 1.7; max-width: 600px; }
+  .svc-items { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; }
+  .svc-item { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; transition: box-shadow .25s, border-color .25s; }
+  .svc-item:hover { box-shadow: 0 6px 20px rgba(131,103,171,.1); border-color: rgba(131,103,171,.3); }
+  .svc-item h4 { font-family: var(--font-h); font-size: .95rem; font-weight: 700; color: var(--purple); margin-bottom: .5rem; }
+  .svc-item p { font-size: .84rem; color: var(--text); line-height: 1.65; }
+  .svc-item a { font-size: .82rem; color: var(--purple); font-weight: 600; text-decoration: none; margin-top: .75rem; display: inline-block; }
+  .svc-item a:hover { text-decoration: underline; }
+  /* Cloud Partners Grid */
+  .cloud-partners { padding: 4rem 0; background: var(--bg-alt); }
+  .cloud-partners h2 { font-family: var(--font-h); font-size: 1.6rem; font-weight: 800; text-align: center; color: var(--text-dark); margin-bottom: .75rem; }
+  .cloud-partners .lead { text-align: center; color: var(--text-light); font-size: .95rem; margin-bottom: 2.5rem; }
+  .cloud-logo-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 1.25rem; align-items: center; }
+  .cloud-logo-card {
+    background: white; border: 1px solid var(--border); border-radius: 12px;
+    padding: 1.5rem 1rem; display: flex; flex-direction: column; align-items: center; gap: .75rem;
+    transition: box-shadow .25s, transform .25s;
+  }
+  .cloud-logo-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,.08); transform: translateY(-3px); }
+  .cloud-logo-card svg { width: 100%; max-width: 120px; height: 40px; }
+  .cloud-logo-card .badge {
+    font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    padding: .2rem .5rem; border-radius: 4px; background: var(--purple-bg); color: var(--purple);
+  }
+  .cloud-logo-card .badge.gold { background: #fff8e1; color: #b8860b; }
+  .cloud-logo-card .badge.apjc { background: #f0fdf4; color: #166534; }
+  /* MSP Feature */
+  .msp-section { padding: 4.5rem 0; }
+  .msp-section h2 { font-family: var(--font-h); font-size: 1.6rem; font-weight: 800; text-align: center; color: var(--text-dark); margin-bottom: 2.5rem; }
+  .msp-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.5rem; }
+  .msp-item { display: flex; gap: 1.25rem; padding: 1.5rem; border: 1px solid var(--border); border-radius: 12px; background: white; }
+  .msp-bullet { width: 44px; height: 44px; border-radius: 10px; background: var(--purple); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .msp-bullet svg { width: 20px; height: 20px; stroke: white; }
+  .msp-item h4 { font-family: var(--font-h); font-size: .95rem; font-weight: 700; color: var(--text-dark); margin-bottom: .35rem; }
+  .msp-item p { font-size: .84rem; color: var(--text); line-height: 1.65; }
+  /* Responsive */
+  @media (max-width: 960px) {
+    .svc-items { grid-template-columns: repeat(2,1fr); }
+    .cloud-logo-grid { grid-template-columns: repeat(3,1fr); }
+    .msp-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .svc-items { grid-template-columns: 1fr; }
+    .cloud-logo-grid { grid-template-columns: repeat(2,1fr); }
+    .svc-cat-header { flex-direction: column; gap: 1rem; }
+  }
+  </style>
+</head>
+<body data-page="services">
+
+<div id="nav-placeholder"></div>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb-bar">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="./index.html">首頁</a>
+      <span>產品服務</span>
+    </nav>
+  </div>
+</div>
+
+<!-- Page Banner -->
+<div class="page-banner-wrap">
+  <div class="container">
+    <h1 class="page-banner-title">產品服務總覽</h1>
+    <p class="page-banner-sub">從 Cloudflare 資安防護到多雲架構、AI 落地與 24×7 MSP 維運，一站式搞定</p>
+  </div>
+</div>
+
+<!-- Cloudflare Services -->
+<section class="svc-category" id="cloudflare" aria-labelledby="cf-title">
+  <div class="container">
+    <div class="svc-cat-header">
+      <div class="svc-cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <div class="svc-cat-title">
+        <h2 id="cf-title">Cloudflare 資安防護服務</h2>
+        <p>身為 Cloudflare APJC 亞太授權代理商，AgileBest 提供完整的 Cloudflare 產品導入、本地化技術支援與優化服務，協助企業建立零信任安全邊界。</p>
+      </div>
+    </div>
+    <div class="svc-items">
+      <div class="svc-item">
+        <h4>DDoS 攻擊緩解</h4>
+        <p>Cloudflare 全球 300+ Tbps 網路容量，自動偵測並在秒級內吸收、過濾大規模 DDoS 攻擊，無流量上限承諾。</p>
+        <a href="./cloudflare.html">了解 Cloudflare 方案 →</a>
+      </div>
+      <div class="svc-item">
+        <h4>Web Application Firewall</h4>
+        <p>OWASP Top 10 規則集、自訂規則引擎，精準阻擋 SQL 注入、XSS 等 Web 攻擊，降低誤判率。</p>
+      </div>
+      <div class="svc-item">
+        <h4>全球 CDN 加速</h4>
+        <p>覆蓋 320+ 城市的 PoP 節點，智慧路由讓全球用戶獲得極速載入體驗，靜態與動態內容全加速。</p>
+      </div>
+      <div class="svc-item">
+        <h4>Zero Trust / SASE</h4>
+        <p>Cloudflare One 平台：ZTNA、SWG、CASB、Magic WAN，取代傳統 VPN，實現無邊界安全存取。</p>
+      </div>
+      <div class="svc-item">
+        <h4>Cloudflare Workers</h4>
+        <p>邊緣運算平台，在全球 PoP 節點部署 JavaScript/WASM 應用，延遲降至 50ms 以內，彈性計費。</p>
+      </div>
+      <div class="svc-item">
+        <h4>DNS &amp; SSL 管理</h4>
+        <p>全球最快 DNS 解析（1.1.1.1）、通用 SSL 憑證、自動更新，一鍵管理企業所有網域安全設定。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cloud -->
+<section class="svc-category alt" id="cloud" aria-labelledby="cloud-title">
+  <div class="container">
+    <div class="svc-cat-header">
+      <div class="svc-cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+      </div>
+      <div class="svc-cat-title">
+        <h2 id="cloud-title">多雲架構整合服務</h2>
+        <p>AgileBest 代理五大頂尖雲端平台，提供中立的多雲策略規劃，避免單一雲廠商鎖定，以最佳成本實現業務目標。</p>
+      </div>
+    </div>
+    <div class="svc-items">
+      <div class="svc-item">
+        <h4>多雲策略規劃</h4>
+        <p>依業務需求分析最適雲端組合，制定遷移路徑與成本預測，避免過度採購與資源浪費。</p>
+      </div>
+      <div class="svc-item">
+        <h4>雲端遷移服務</h4>
+        <p>評估現有架構、規劃遷移方案、執行遷移與驗證，支援 Lift & Shift、容器化、微服務重構。</p>
+      </div>
+      <div class="svc-item">
+        <h4>混合雲 / 私有雲</h4>
+        <p>整合地端機房與公有雲，建立安全連線（VPN/DirectConnect），實現敏感數據本地存放合規要求。</p>
+      </div>
+      <div class="svc-item">
+        <h4>雲端成本優化</h4>
+        <p>FinOps 方法論，分析資源使用率、預留實例建議、Spot/Preemptible 策略，平均節省 30% 雲費。</p>
+      </div>
+      <div class="svc-item">
+        <h4>容器 &amp; Kubernetes</h4>
+        <p>EKS、GKE、AKS 部署與管理，CI/CD 流水線建置，GitOps 工作流，幫助團隊加速交付。</p>
+      </div>
+      <div class="svc-item">
+        <h4>大陸市場雲端</h4>
+        <p>騰訊雲、Huawei Cloud 在地化部署，協助台港企業進入大陸市場，解決 ICP 備案與合規問題。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI -->
+<section class="svc-category" id="ai" aria-labelledby="ai-title">
+  <div class="container">
+    <div class="svc-cat-header">
+      <div class="svc-cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/><circle cx="18" cy="6" r="4"/></svg>
+      </div>
+      <div class="svc-cat-title">
+        <h2 id="ai-title">AI 智慧解決方案</h2>
+        <p>從 AI 基礎設施建置到應用開發，AgileBest 協助企業快速落地 AI，將數據轉化為商業價值。</p>
+      </div>
+    </div>
+    <div class="svc-items">
+      <div class="svc-item">
+        <h4>LLM 企業部署</h4>
+        <p>私有化 LLM 部署（Llama、Mistral 等開源模型）或 API 整合（OpenAI、Claude、Gemini），確保數據安全。</p>
+      </div>
+      <div class="svc-item">
+        <h4>RAG 知識庫系統</h4>
+        <p>以企業內部文件建立向量知識庫，搭配 LLM 實現精準問答，降低幻覺（Hallucination）問題。</p>
+      </div>
+      <div class="svc-item">
+        <h4>GPU 雲端資源</h4>
+        <p>彈性 GPU 叢集（A100/H100）供 AI 訓練與推理，按需計費，避免高昂的硬體採購成本。</p>
+      </div>
+      <div class="svc-item">
+        <h4>AI 應用開發</h4>
+        <p>客製化 AI Agent、自動化工作流、智慧客服、文件分析系統，從 PoC 到生產環境交付。</p>
+      </div>
+      <div class="svc-item">
+        <h4>MLOps 平台</h4>
+        <p>模型訓練管道、版本管理、A/B 測試、模型監控，建立可持續迭代的 AI 工程體系。</p>
+      </div>
+      <div class="svc-item">
+        <h4>AI 資安整合</h4>
+        <p>AI 驅動的威脅偵測、異常行為分析、SOAR 自動化響應，提升 SOC 效率降低誤報率。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MSP -->
+<section class="svc-category alt" id="msp" aria-labelledby="msp-title">
+  <div class="container">
+    <div class="svc-cat-header">
+      <div class="svc-cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div class="svc-cat-title">
+        <h2 id="msp-title">24×7 MSP 維運服務</h2>
+        <p>全年無休的雲端託管維運服務，以 SLA 保障業務連續性，讓您的技術團隊專注在核心創新。</p>
+      </div>
+    </div>
+    <div class="msp-grid">
+      <div class="msp-item">
+        <div class="msp-bullet"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div>
+          <h4>24×7 監控與告警</h4>
+          <p>基礎設施、應用程式、資安事件全面監控，P1 事件 15 分鐘內響應，即時通報與處理。</p>
+        </div>
+      </div>
+      <div class="msp-item">
+        <div class="msp-bullet"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div>
+          <h4>資安事件響應</h4>
+          <p>SOC 服務整合，安全事件分析與取證，執行緊急隔離與修復，提供事後報告與建議。</p>
+        </div>
+      </div>
+      <div class="msp-item">
+        <div class="msp-bullet"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div>
+          <h4>雲端成本管理</h4>
+          <p>每月雲費分析報告、資源右調整建議、預留實例規劃，協助客戶持續優化雲端 TCO。</p>
+        </div>
+      </div>
+      <div class="msp-item">
+        <div class="msp-bullet"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+        <div>
+          <h4>系統維護與升級</h4>
+          <p>作業系統修補、容器映像更新、資料庫版本升級，維護視窗管理，確保系統安全與效能。</p>
+        </div>
+      </div>
+      <div class="msp-item">
+        <div class="msp-bullet"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <div>
+          <h4>備份與災難復原</h4>
+          <p>自動化備份策略、跨區域 DR 演練、RTO/RPO 目標設定，確保業務不因災難中斷。</p>
+        </div>
+      </div>
+      <div class="msp-item">
+        <div class="msp-bullet"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
+        <div>
+          <h4>SLA 保障報告</h4>
+          <p>每月服務報告含可用率統計、事件摘要、效能趨勢，透明化服務品質，驗證 99.9% SLA。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- iGaming / Entertainment Vertical -->
+<section class="svc-category" id="igaming" aria-labelledby="ig-title">
+  <div class="container">
+    <div class="svc-cat-header">
+      <div class="svc-cat-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 12h.01M8 12a1 1 0 1 0 2 0 1 1 0 0 0-2 0M14 10v4M12 12h4"/></svg>
+      </div>
+      <div class="svc-cat-title">
+        <h2 id="ig-title">娛樂產業 / iGaming 解決方案</h2>
+        <p>專為娛樂產業客群提供雲端與地端應用技術整合和網路優化，協助跨國集團遊戲服務事業體打造一站式遊戲整合服務平台，實現線上遊戲供應鏈的各樣服務串接與資訊安全無縫整合。</p>
+      </div>
+    </div>
+    <div class="svc-items">
+      <div class="svc-item">
+        <h4>多雲整合管理平台</h4>
+        <p>跨 AWS、GCP、Tencent Cloud 的統一管理層，整合遊戲伺服器、玩家數據與計費系統，降低多雲運維複雜度。</p>
+      </div>
+      <div class="svc-item">
+        <h4>影音媒體交付 &amp; SDK 整合</h4>
+        <p>低延遲直播串流、影音 SDK 整合服務，搭配 Cloudflare CDN 實現 sub-100ms 全球玩家體驗。</p>
+      </div>
+      <div class="svc-item">
+        <h4>多元線上金流閘道</h4>
+        <p>多支付閘道串接（信用卡、加密貨幣、電子錢包），整合 KYC/AML 身份驗證與反詐騙機制，符合各司法管轄區合規要求。</p>
+      </div>
+      <div class="svc-item">
+        <h4>大數據分析系統整合</h4>
+        <p>即時玩家行為分析、賠率引擎優化、留存率預測模型，以機器學習驅動精準行銷與風控決策。</p>
+      </div>
+      <div class="svc-item">
+        <h4>多媒體行銷管理平台</h4>
+        <p>跨渠道行銷自動化、affiliate 追蹤系統、個人化推播，整合 CRM 提升玩家 LTV。</p>
+      </div>
+      <div class="svc-item">
+        <h4>中國地區網路加速</h4>
+        <p>透過騰訊雲 / 華為雲，提供大陸市場專屬 CDN 加速與 ICP 備案協助，繞過 GFW 延遲問題，確保大陸玩家流暢體驗。</p>
+      </div>
+      <div class="svc-item">
+        <h4>DDoS 防護 &amp; 資安架構</h4>
+        <p>Cloudflare 企業級 DDoS 緩解保護遊戲伺服器，WAF 阻擋 Bot 攻擊與作弊行為，資安無縫整合於遊戲供應鏈。</p>
+      </div>
+      <div class="svc-item">
+        <h4>APP 開發設計</h4>
+        <p>iOS / Android 原生 APP 開發與 H5 輕量版，整合遊戲 SDK、支付模組與客服系統，縮短上市時程。</p>
+      </div>
+      <div class="svc-item">
+        <h4>客服系統建置 &amp; 串接</h4>
+        <p>全天候客服平台整合（Live Chat / AI 機器人）、多語言支援、工單系統，提升玩家滿意度與留存率。</p>
+      </div>
+    </div>
+    <div style="margin-top:2rem;padding:1.5rem;background:var(--purple-bg);border-radius:12px;border:1px solid rgba(131,103,171,.2);">
+      <p style="font-size:.9rem;color:var(--text);line-height:1.8;margin:0;"><strong style="color:var(--purple);">超過 30 位專業技術服務與開發團隊支援，超過十年產業服務經驗</strong>，提供 24×7 雲端 MSP 維運服務，確保客戶業務營運穩定與安全。AgileBest 協助跨國娛樂集團實現線上遊戲供應鏈各樣服務串接與資訊安全無縫整合，簡化應用管理流程，大幅提升終端客戶體驗與安全性。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Cloud Partners -->
+<div class="cloud-partners">
+  <div class="container">
+    <h2>合作雲端平台</h2>
+    <p class="lead">AgileBest 代理五大頂尖雲端平台，為您的業務選擇最適合的雲端組合</p>
+    <div class="cloud-logo-grid">
+      <!-- Cloudflare -->
+      <div class="cloud-logo-card">
+        <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="30" font-family="Arial" font-size="22" font-weight="bold" fill="#f38020">Cloudflare</text>
+        </svg>
+        <span class="badge apjc">APJC 授權代理</span>
+      </div>
+      <!-- AWS -->
+      <div class="cloud-logo-card">
+        <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="20" y="30" font-family="Arial" font-size="22" font-weight="bold" fill="#FF9900">Amazon</text>
+          <text x="20" y="50" font-family="Arial" font-size="14" fill="#232F3E">Web Services</text>
+        </svg>
+        <span class="badge gold">Advanced Partner</span>
+      </div>
+      <!-- GCP -->
+      <div class="cloud-logo-card">
+        <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="30" font-family="Arial" font-size="18" font-weight="bold" fill="#4285F4">Google Cloud</text>
+        </svg>
+        <span class="badge">認證合作夥伴</span>
+      </div>
+      <!-- Tencent -->
+      <div class="cloud-logo-card">
+        <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="5" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="#006EFF">Tencent Cloud</text>
+        </svg>
+        <span class="badge">授權代理商</span>
+      </div>
+      <!-- Huawei -->
+      <div class="cloud-logo-card">
+        <svg viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+          <text x="5" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="#CF0A2C">Huawei Cloud</text>
+        </svg>
+        <span class="badge">授權服務商</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<section class="cta-band" aria-label="聯絡我們">
+  <div class="container">
+    <h2>找不到您需要的服務？<span>歡迎直接諮詢</span></h2>
+    <p>AgileBest 顧問團隊將依照您的業務需求，量身規劃最適合的雲端與資安解決方案。</p>
+    <div class="cta-actions">
+      <a href="./contact.html" class="btn-primary" style="font-size:.95rem;padding:.85rem 2rem;">立即免費諮詢 →</a>
+      <a href="./cloudflare.html" class="btn-outline" style="font-size:.95rem;padding:.83rem 2rem;">Cloudflare 詳細方案</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="./components/nav.js"></script>
+<script src="./components/footer.js"></script>
+<script src="./components/loader.js"></script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AgileBest | Cloudflare APJC 亞太授權代理商｜AI 雲端整合服務</title>
+  <meta name="description" content="AgileBest 自 2016 年深耕雲端，為亞洲領先 AI 智慧與雲端供應商。Cloudflare APJC 亞太授權代理商，代理 AWS、Google Cloud、Tencent Cloud、Huawei Cloud，提供多雲整合與 24×7 MSP 服務。" />
+  <meta name="keywords" content="AgileBest,Cloudflare代理商,APJC,AWS,Google Cloud,多雲整合,AI雲端,MSP維運" />
+  <link rel="canonical" href="https://www.agile-best.com/" />
+  <meta property="og:type" content="website" /><meta property="og:title" content="AgileBest | Cloudflare APJC 亞太授權代理商" />
+  <meta property="og:description" content="AgileBest — 亞洲領先 AI 雲端供應商，Cloudflare APJC 亞太授權代理商，30+ 認證工程師，24×7 MSP 維運。" />
+  <meta property="og:url" content="https://www.agile-best.com/" />
+  <link rel="stylesheet" href="./assets/shared.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","@id":"https://www.agile-best.com/#org","name":"AgileBest","alternateName":"Agile-Best Technology Co.","url":"https://www.agile-best.com","foundingDate":"2016","description":"亞洲領先AI智慧服務與雲端供應商，Cloudflare APJC亞太地區授權代理商","areaServed":["TW","HK","SG","MY"],"numberOfEmployees":{"@type":"QuantitativeValue","minValue":30},"sameAs":["https://www.facebook.com/agilebest","https://twitter.com/agilebest"]}
+  </script>
+  <style>
+  /* ── HERO SLIDER ── */
+  .hero-slider { position: relative; background: #e8e8e8; overflow: hidden; height: 560px; }
+  .slides { display: flex; height: 100%; transition: transform .5s ease; }
+  .slide {
+    min-width: 100%; height: 100%;
+    display: flex; align-items: center; padding: 0 3rem;
+    position: relative;
+  }
+  .slide-1 { background: #eaeaea; }
+  .slide-2 { background: linear-gradient(135deg, var(--purple-bg) 0%, #ddd8f0 100%); }
+  .slide-content { max-width: 700px; }
+  .slide-logos { display: flex; align-items: center; gap: 2rem; margin-bottom: 2rem; flex-wrap: wrap; }
+  .slide-logo-ab {
+    display: flex; align-items: center; gap: .6rem;
+  }
+  .slide-logo-ab .si { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 42px; height: 42px; }
+  .slide-logo-ab .si span { border-radius: 4px; background: var(--purple); }
+  .slide-logo-ab .si span:nth-child(2) { background: var(--lime); }
+  .slide-logo-ab .si span:nth-child(3) { background: var(--purple-l); opacity:.7; }
+  .slide-logo-ab span.st { font-family: var(--font-h); font-size: 1.35rem; font-weight: 800; color: var(--text-dark); letter-spacing: .05em; }
+  .slide-logo-ab span.st em { color: var(--lime-d); font-style: normal; }
+  .slide-sep { font-size: 2rem; color: #bbb; font-weight: 300; }
+  .cf-orange-logo svg { width: 200px; height: auto; }
+  .slide-content h2 { font-family: var(--font-h); font-size: clamp(1.4rem,3.5vw,2.2rem); font-weight: 800; color: var(--text-dark); line-height: 1.3; margin-bottom: 1rem; }
+  .slide-content p { font-size: 1rem; color: var(--text); line-height: 1.8; margin-bottom: 1.75rem; max-width: 580px; }
+  /* Slider controls */
+  .slider-dots { position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); display: flex; gap: .5rem; z-index: 5; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(0,0,0,.25); border: none; cursor: pointer; transition: background .3s, transform .3s; }
+  .dot.active { background: var(--purple); transform: scale(1.2); }
+  .slider-arrow {
+    position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+    width: 44px; height: 44px; border-radius: 50%;
+    background: rgba(255,255,255,.7); border: none; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: background .2s;
+  }
+  .slider-arrow:hover { background: var(--purple); color: white; }
+  .slider-arrow svg { width: 20px; height: 20px; }
+  .arrow-prev { left: 1rem; }
+  .arrow-next { right: 1rem; }
+
+  /* ── SERVICES GRID ── */
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .service-card { padding: 2rem 1.75rem; }
+
+  /* ── PARTNERS STRIP ── */
+  .partners-strip { background: var(--bg-light); padding: 3rem 0; }
+  .partners-label { text-align: center; font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text-light); margin-bottom: 2rem; }
+  .partners-row { display: flex; align-items: center; justify-content: center; gap: 3rem; flex-wrap: wrap; }
+  .partner-logo {
+    display: flex; flex-direction: column; align-items: center; gap: .5rem;
+    opacity: .7; transition: opacity .2s; cursor: default;
+  }
+  .partner-logo:hover { opacity: 1; }
+  .partner-logo-mark { width: 64px; height: 40px; display: flex; align-items: center; justify-content: center; }
+  .partner-logo-mark svg { width: 100%; height: 100%; }
+  .partner-name { font-size: .72rem; font-weight: 700; color: var(--text-light); letter-spacing: .04em; }
+
+  /* ── WHY ── */
+  .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
+  .why-card { text-align: center; padding: 2rem 1.25rem; }
+  .why-icon { width: 64px; height: 64px; border-radius: 50%; background: var(--purple-bg); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; transition: background .2s; }
+  .why-icon svg { width: 28px; height: 28px; color: var(--purple); transition: color .2s; }
+  .why-card:hover .why-icon { background: var(--purple); }
+  .why-card:hover .why-icon svg { color: white; }
+  .why-card h4 { font-family: var(--font-h); font-size: .9rem; font-weight: 700; color: var(--text-dark); margin-bottom: .5rem; }
+  .why-card p { font-size: .83rem; color: var(--text); line-height: 1.65; }
+
+  @media(max-width:768px){ .services-grid{grid-template-columns:1fr;} .why-grid{grid-template-columns:repeat(2,1fr);} .slide{padding:0 1.5rem;} .slide-logos{gap:1rem;} }
+  @media(max-width:520px){ .why-grid{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body data-page="home">
+<div id="nav-placeholder"></div>
+
+<!-- HERO SLIDER -->
+<section class="hero-slider" aria-label="主視覺輪播">
+  <div class="slides" id="slides">
+
+    <!-- Slide 1: Cloudflare Partnership -->
+    <div class="slide slide-1">
+      <div class="slide-content">
+        <div class="slide-logos">
+          <div class="slide-logo-ab">
+            <div class="si" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <span class="st">AGi<em>LE</em> BEST</span>
+          </div>
+          <span class="slide-sep">×</span>
+          <div class="cf-orange-logo" aria-label="Cloudflare">
+            <svg viewBox="0 0 300 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M90 55H30C23 55 17 49 17 42s6-13 13-13c1 0 2 .2 3 .4C36 23 43 18 51 18c6 0 11 2.7 14.5 7 2.5-1.6 5.5-2.5 8.5-2.5 8 0 14.5 5.8 15.3 13.5.8-.2 1.6-.3 2.4-.3 6.9 0 12.5 5.6 12.5 12.5 0 .6-.1 1.3-.2 1.8z" fill="#F6821F"/>
+              <text x="110" y="50" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#404040">Cloudflare</text>
+              <circle cx="297" cy="18" r="4" fill="#F6821F"/>
+            </svg>
+          </div>
+        </div>
+        <h2>Agile Best 宣布與全球雲端防護龍頭<br>Cloudflare 強強聯手</h2>
+        <p>Agile Best 在新加坡正式宣布重大戰略里程碑：與全球雲端防護龍頭 Cloudflare 強強聯手，正式成為其 APJC 亞太地區代理商，攜手拓展該區域市場版圖。</p>
+        <a href="./cloudflare.html" class="btn-primary">閱讀更多 →</a>
+      </div>
+    </div>
+
+    <!-- Slide 2: Multi-cloud services -->
+    <div class="slide slide-2">
+      <div class="slide-content">
+        <div style="display:inline-flex;align-items:center;gap:.4rem;background:rgba(131,103,171,.15);border:1px solid rgba(131,103,171,.3);border-radius:20px;padding:.3rem .9rem;font-size:.75rem;font-weight:700;color:var(--purple-d);letter-spacing:.08em;text-transform:uppercase;margin-bottom:1rem;">亞洲領先 AI 雲端供應商</div>
+        <h2>多雲整合 × AI 智慧服務<br>協助企業數位轉型</h2>
+        <p>AgileBest 自 2016 年深耕雲端，代理 AWS、Google Cloud、Tencent Cloud、Huawei Cloud，並提供 Machine Learning、Data Analytics、Generative AI 及 MSP 全託管維運服務。</p>
+        <div style="display:flex;gap:.85rem;flex-wrap:wrap;">
+          <a href="./services.html" class="btn-primary">瀏覽產品服務</a>
+          <a href="./about.html" class="btn-outline-dark">了解我們</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="slider-arrow arrow-prev" id="prev" aria-label="上一張">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="slider-arrow arrow-next" id="next" aria-label="下一張">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+  <div class="slider-dots">
+    <button class="dot active" data-idx="0" aria-label="第1張"></button>
+    <button class="dot" data-idx="1" aria-label="第2張"></button>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar" role="region" aria-label="公司關鍵數字">
+  <div class="container">
+    <div class="stats-grid">
+      <div><div class="stat-num">2016</div><div class="stat-label">成立年份，深耕雲端 10+ 年</div></div>
+      <div><div class="stat-num">30+</div><div class="stat-label">認證技術工程師</div></div>
+      <div><div class="stat-num">500+</div><div class="stat-label">企業客戶服務經驗</div></div>
+      <div><div class="stat-num">24×7</div><div class="stat-label">MSP 全年無休維運</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- CORE SERVICES -->
+<section class="section" aria-labelledby="svc-title">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Core Services · 核心服務</span>
+      <h2 class="section-title" id="svc-title">打造企業<span>完整雲端生態系</span></h2>
+      <div class="title-line center"></div>
+      <p class="section-sub center">從雲端遷移到 AI 落地，從資安防護到全天候維運，AgileBest 提供一站式企業雲端服務</p>
+    </div>
+    <div class="services-grid">
+      <article class="card service-card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+        <h3>多雲整合服務</h3>
+        <p>代理 AWS、Google Cloud、Tencent Cloud、Huawei Cloud，為企業量身打造多雲服務架構，建置完整雲端生態系。</p>
+        <a href="./services.html" class="card-link">了解更多 →</a>
+      </article>
+      <article class="card service-card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Cloudflare 資安防護</h3>
+        <p>作為 Cloudflare APJC 亞太授權代理商，提供 DDoS 防護、CDN、WAF、Zero Trust SASE 完整解決方案。</p>
+        <a href="./cloudflare.html" class="card-link">了解更多 →</a>
+      </article>
+      <article class="card service-card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <h3>AI 人工智慧服務</h3>
+        <p>Machine Learning、Data Analytics、Generative AI 落地應用，協助企業從資料到洞察，實現 AI 驅動成長。</p>
+        <a href="./services.html#ai" class="card-link">了解更多 →</a>
+      </article>
+      <article class="card service-card">
+        <div class="card-icon lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <h3>MSP 全託管維運</h3>
+        <p>24×7 全年無休雲端 MSP 維運監控，確保業務穩定運行，異常即時告警處理，適合中大型企業與跨國集團。</p>
+        <a href="./services.html#msp" class="card-link">了解更多 →</a>
+      </article>
+      <article class="card service-card">
+        <div class="card-icon lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>Infrastructure 基礎架構</h3>
+        <p>雲端基礎建設規劃、Cloud Migration 遷移、DevOps CI/CD 管線建置，加速企業現代化轉型。</p>
+        <a href="./services.html" class="card-link">了解更多 →</a>
+      </article>
+      <article class="card service-card">
+        <div class="card-icon lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>技術培訓認證</h3>
+        <p>Infrastructure Training、雲端安全、Generative AI 等專業培訓課程，協助企業培養內部雲端人才。</p>
+        <a href="./about.html" class="card-link">了解更多 →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS STRIP -->
+<div class="partners-strip" role="region" aria-label="合作夥伴">
+  <div class="container">
+    <p class="partners-label">Official Partners · 官方合作夥伴</p>
+    <div class="partners-row">
+      <a href="./partners.html" class="partner-logo">
+        <div class="partner-logo-mark">
+          <svg viewBox="0 0 100 40" fill="none"><text x="0" y="30" font-family="Arial" font-size="26" font-weight="bold" fill="#F90">aws</text><path d="M52 28 Q58 32 64 28" stroke="#F90" stroke-width="2.5" fill="none"/></svg>
+        </div>
+        <span class="partner-name">Amazon Web Services</span>
+      </a>
+      <a href="./partners.html" class="partner-logo">
+        <div class="partner-logo-mark">
+          <svg viewBox="0 0 100 40" fill="none"><circle cx="20" cy="20" r="8" fill="#4285F4"/><circle cx="35" cy="12" r="8" fill="#EA4335"/><circle cx="50" cy="20" r="8" fill="#FBBC04"/><circle cx="35" cy="28" r="8" fill="#34A853"/></svg>
+        </div>
+        <span class="partner-name">Google Cloud</span>
+      </a>
+      <a href="./cloudflare.html" class="partner-logo">
+        <div class="partner-logo-mark">
+          <svg viewBox="0 0 100 40" fill="none"><path d="M70 30H25C20 30 16 26 16 21s4-9 9-9c.8 0 1.5.1 2.2.3C29 8 34 5 40 5c4 0 7.5 1.8 9.8 4.7 1.7-1 3.7-1.6 5.7-1.6 5.5 0 9.9 4 10.5 9.3.5-.1 1-.2 1.5-.2 4.7 0 8.5 3.8 8.5 8.5 0 .5 0 1-.1 1.3z" fill="#F6821F"/></svg>
+        </div>
+        <span class="partner-name">Cloudflare APJC</span>
+      </a>
+      <a href="./partners.html" class="partner-logo">
+        <div class="partner-logo-mark">
+          <svg viewBox="0 0 100 40" fill="none"><text x="5" y="28" font-family="Arial" font-size="14" font-weight="bold" fill="#c7000b">Tencent</text><text x="5" y="38" font-family="Arial" font-size="10" fill="#888">Cloud</text></svg>
+        </div>
+        <span class="partner-name">Tencent Cloud</span>
+      </a>
+      <a href="./partners.html" class="partner-logo">
+        <div class="partner-logo-mark">
+          <svg viewBox="0 0 100 40" fill="none"><text x="5" y="28" font-family="Arial" font-size="14" font-weight="bold" fill="#e60026">HUAWEI</text><text x="5" y="38" font-family="Arial" font-size="10" fill="#888">Cloud</text></svg>
+        </div>
+        <span class="partner-name">Huawei Cloud</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- WHY AGILEBEST -->
+<section class="section bg-purple-light" aria-labelledby="why-title">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Why AgileBest · 選擇我們的理由</span>
+      <h2 class="section-title" id="why-title">超過 <span>10 年</span>雲端服務深厚底蘊</h2>
+      <div class="title-line center"></div>
+    </div>
+    <div class="why-grid">
+      <div class="card why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h4>APJC 官方授權代理商</h4>
+        <p>Cloudflare 亞太地區正式授權代理商，享有最高層級技術支援資質</p>
+      </div>
+      <div class="card why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h4>30+ 認證工程師</h4>
+        <p>持有 AWS、GCP、Cloudflare 等多項原廠認證的菁英技術團隊</p>
+      </div>
+      <div class="card why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <h4>24×7 MSP 維運</h4>
+        <p>全年無休監控與事件響應，確保業務零中斷，SLA 保障服務品質</p>
+      </div>
+      <div class="card why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+        <h4>多雲一站式整合</h4>
+        <p>AWS、GCP、Tencent、Huawei、Cloudflare，統一窗口管理多雲環境</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" aria-label="聯絡我們">
+  <div class="container">
+    <h2>準備好加速您的<span>雲端旅程</span>了嗎？</h2>
+    <p>AgileBest 專業顧問提供免費架構諮詢，協助您規劃最適合的多雲與資安解決方案。</p>
+    <div class="cta-actions">
+      <a href="./contact.html" class="btn-primary" style="font-size:.95rem;padding:.85rem 2rem;">立即免費諮詢 →</a>
+      <a href="./cloudflare.html" class="btn-outline" style="font-size:.95rem;padding:.83rem 2rem;">了解 Cloudflare 方案</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="./components/nav.js"></script>
+<script src="./components/footer.js"></script>
+<script src="./components/loader.js"></script>
+<script>
+  // Simple auto slider
+  let cur = 0;
+  const slides = document.getElementById('slides');
+  const dots = document.querySelectorAll('.dot');
+  const total = dots.length;
+  function goTo(n) {
+    cur = (n + total) % total;
+    slides.style.transform = 'translateX(-' + (cur * 100) + '%)';
+    dots.forEach((d, i) => d.classList.toggle('active', i === cur));
+  }
+  document.getElementById('prev')?.addEventListener('click', () => goTo(cur - 1));
+  document.getElementById('next')?.addEventListener('click', () => goTo(cur + 1));
+  dots.forEach(d => d.addEventListener('click', () => goTo(+d.dataset.idx)));
+  setInterval(() => goTo(cur + 1), 5000);
+</script>
+</body>
+</html>
